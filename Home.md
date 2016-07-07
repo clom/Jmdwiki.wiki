@@ -24,8 +24,8 @@
 
 * やること
  - daily scrum
-  - 昼休み google hangout でmtg (12:30)
+   - 昼休み google hangout でmtg (12:30)
  - Scrum Master
-  - @mayok
+   - @mayok
  - Product Owner
-  - @everyone
+   - @everyone
