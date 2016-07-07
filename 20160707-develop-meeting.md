@@ -29,7 +29,7 @@
 # 今週やること
 * 文字描画に関する実装
  - Markdown でかける
- - export to html
+ - html に変換
  - 作成
  - 編集
 
