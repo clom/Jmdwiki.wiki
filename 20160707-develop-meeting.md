@@ -29,9 +29,8 @@
 # 今週やること
 * 文字描画に関する実装
  - Markdown でかける
- - html に変換
- - 作成
- - ~~編集~~
+ - markdown を html に変換
+ - ページ作成
 
 # やったこと
 * ZenHub for GitHub 導入
