@@ -7,8 +7,8 @@
 
 ## ルール
 * クラス・変数の命名規則
- - クラス PascalCase (e.g. HogeHoge)
- - 定数, フィールド, メソッド camelCase (e.g. hogehoge)
+ - クラス PascalCase
+ - 定数, フィールド, メソッド camelCase
 
 * Branch
  - issue/(Issue番号)
