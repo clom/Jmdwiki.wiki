@@ -31,7 +31,7 @@
  - Markdown でかける
  - html に変換
  - 作成
- - 編集
+ - ~~編集~~
 
 # やったこと
 * ZenHub for GitHub 導入
