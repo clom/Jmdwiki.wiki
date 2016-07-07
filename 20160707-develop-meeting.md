@@ -27,7 +27,7 @@
     - timestamp
 
 # 今週やること
-* 実装(文字描画に関する)
+* 文字描画に関する実装
  - Markdown でかける
  - export to html
  - 作成
