@@ -16,7 +16,7 @@
     - content_id int
     - created_at timestamp
   - method
-    - bool save()
+    - boolean save()
     - String getTitle()
     - int getContentId()
 * history
@@ -33,7 +33,11 @@
   - id varchar(256)
   - password_digest varchar(64) 
     - sha256
-
+* register
+  - method
+    - boolean createAccount()
+    - boolean deleteAccount()
+    - boolean modifyAccount()
 ## これからすること
 * view をなんとかする
 * ページ関係を終わらせる
