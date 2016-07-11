@@ -27,11 +27,18 @@
 ## model
 * Article
   - field
-    - int id
+    - int articleId
+    - int contentId
     - String title
+      - タイトル
     - String content
+      - 本文
+    - Timestamp timestamp
   - method
-    - Article(int id)
+    - Article(int articleId)
+      - idをもとにデーターベースから現在のデータを
+    - Article(int articleId, int contentId)
+      - id,contentIdをもとにそのバージョンのデータを
     - String getTitle()
     - String getContent()
     - int getArticleId()
@@ -40,7 +47,9 @@
     - List<Article> articles
   - method
     - History(int articleId)
-    - List<String> getDiff()
+      - articleIdより全バージョンのarticleを作成
+    - List<String> getDiff(?)
+      - 差分表示
 * User
   - String id
   - String password_digest
@@ -48,17 +57,22 @@
 ## Controller
 * RegisterController
   - method
-    - boolean createAccount(String userId, String password)
-    - boolean deleteAccount(String userId, String password)
-    - boolean modifyAccount(String userId, String oldPassword, String newPassword)
+    - boolean createAccount(User user)?
+      - view の form からUserインスタンスを生成しデータベースへ
+    - boolean deleteAccount(User user)?
+    - boolean modifyAccount(User user, String newPassword)?
 * WriterController
   - field
     - History history;
   - method
     - createPage()
+      - view よりArticleインスタンスを生成しデータベースへ
     - modifyPage()
+    - revertPage()
+      - historyとか使って過去ページをば
     - deletePage()
     - getLatestArticle()
+      - 最新Articleを取得
 
 ## これからすること
 * view をなんとかする
