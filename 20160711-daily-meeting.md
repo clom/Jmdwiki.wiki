@@ -51,8 +51,13 @@
     - List<String> getDiff(?)
       - 差分表示
 * User
-  - String id
-  - String password_digest
+  - field
+    - String id
+    - String password_digest
+  - method
+    - User(String id, String password)
+    - String getId()
+    - String getPassword()
 
 ## Controller
 * RegisterController
