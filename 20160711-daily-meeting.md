@@ -11,7 +11,7 @@
 ## model
 * article
   - id int
-  - title varchar
+  - title varchar(255)
   - content_id int
   - created_at timestamp
 * history
