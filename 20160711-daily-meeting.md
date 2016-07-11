@@ -15,7 +15,7 @@
   - contents_id int
   - create_at timestamp
 * history
-  - id int
+  - contents_id int
   - article_id int
   - contents longtext
   - create_at timestamp
