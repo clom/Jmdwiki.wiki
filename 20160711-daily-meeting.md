@@ -60,12 +60,18 @@
     - String getPassword()
 
 ## Controller
-* RegisterController
+* AccountController
   - method
     - boolean createAccount(User user)?
       - view の form からUserインスタンスを生成しデータベースへ
     - boolean deleteAccount(User user)?
     - boolean modifyAccount(User user, String newPassword)?
+
+* SignInController
+  - method
+    - boolean authenticate()
+      - ログインのとこ
+
 * WriterController
   - field
     - History history;
