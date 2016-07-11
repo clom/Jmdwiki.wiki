@@ -44,7 +44,8 @@
 * User
   - String id
   - String password_digest
-# Controller
+
+## Controller
 * RegisterController
   - method
     - boolean createAccount(String userId, String password)
@@ -58,6 +59,7 @@
     - modifyPage()
     - deletePage()
     - getLatestArticle()
+
 ## これからすること
 * view をなんとかする
 * ページ関係を終わらせる
