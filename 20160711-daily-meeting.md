@@ -7,11 +7,13 @@
   - Controller の作成
   - View もある程度つくる
 * Play わかんない
-* UIはどうするのか
 
 ## model
 * article
-  - 
+  - id 
+  - title 
+  - text 
+  - create_at 
 * history
   - 
 * user
