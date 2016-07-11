@@ -13,7 +13,7 @@
   - id int
   - title varchar
   - content_id int
-  - create_at timestamp
+  - created_at timestamp
 * history
   - content_id int
   - article_id int
