@@ -20,7 +20,8 @@
   - content longtext
   - created_at timestamp
 * user
-  - id varchar(256)
+  - id int
+  - name varchar(256)
   - password_digest varchar(64) 
     - sha256
 
@@ -35,53 +36,73 @@
       - 本文
     - Timestamp timestamp
   - method
+    - Article()
     - Article(int articleId)
-      - idをもとにデーターベースから現在のデータを
+      - idをもとにデーターベースから現在のデータを取得
     - Article(int articleId, int contentId)
-      - id,contentIdをもとにそのバージョンのデータを
+      - id,contentIdをもとにそのバージョンのデータを取得
     - String getTitle()
     - String getContent()
     - int getArticleId()
+    - void setTitle(String title)
+    - void setContent(String content)
 * History
   - field
     - List\<Article\> articleList
   - method
+    - History(){何もしない}
     - History(int articleId)
       - articleIdより全バージョンのarticleを作成
     - List\<String\> getDiffList(?)
       - 差分表示
 * User
   - field
-    - String id
-    - String password_digest
+    - int id
+    - String name
+    - String passwordDigest
   - method
-    - User(String id, String password)
-    - String getId()
-    - String getPassword()
+    - User()
+    - User(String name, String passwordDigest)
+    - String getName()
+    - String getPasswordDigest()
+    - void setName()
+    - void setPasswordDigest()
 
 ## Controller
-* AccountController
+* UserController
   - method
-    - boolean createAccount(User user)?
-      - view の form からUserインスタンスを生成しデータベースへ
-    - boolean deleteAccount(User user)?
-    - boolean modifyAccount(User user, String newPassword)?
+    - new
+      - 新規作成画面
+    - create
+      - ユーザ作成
+    - edit
+      - 変更画面
+    - update
+      - 変更の更新
+    - destroy
+      - ユーザ削除
 
-* SignInController
+* LoginController
   - method
-    - boolean authenticate()
-      - ログインのとこ
+    - boolean login()
 
-* WriterController
-  - field
-    - History history;
+* LogoutController
   - method
-    - createPage()
-      - view よりArticleインスタンスを生成しデータベースへ
-    - modifyPage()
-    - revertPage()
-      - historyとか使って過去ページをば
-    - deletePage()
+    - boolean Logout()
+
+* ArticleController
+  - method
+    - index()
+      - 一覧
+    - show()
+      - 各ページ
+    - edit()
+    - new()
+    - update()
+    - destroy()
+    - create()
+    - revert()
+      - 過去のバージョンへ変更
 
 ## これからすること
 * view をなんとかする
