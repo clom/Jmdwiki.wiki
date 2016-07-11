@@ -7,6 +7,13 @@
   - Controller の作成
   - View もある程度つくる
 * Play わかんない
-* 
+
+## model
+* article
+  - 
+* history
+  - 
+* user
+  - 
 
 ## これからすること
