@@ -12,10 +12,10 @@
 * article
   - id int
   - title varchar
-  - contents_id int
+  - content_id int
   - create_at timestamp
 * history
-  - contents_id int
+  - content_id int
   - article_id int
   - contents longtext
   - create_at timestamp
