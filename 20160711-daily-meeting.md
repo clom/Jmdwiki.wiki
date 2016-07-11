@@ -17,7 +17,7 @@
 * history
   - content_id int
   - article_id int
-  - contents longtext
+  - content longtext
   - create_at timestamp
 * user
   - id varchar
