@@ -17,6 +17,8 @@
     - created_at timestamp
   - method
     - bool save()
+    - String getTitle()
+    - int getContentId()
 * history
   - field
     - content_id int
@@ -26,8 +28,9 @@
   - method
     - int save(int article_id, String content)
       - return content_id
+    - String getContent(int content_id)
 * user
-  - id varchar
+  - id varchar(256)
   - password_digest varchar(64) 
     - sha256
 
