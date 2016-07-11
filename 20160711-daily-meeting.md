@@ -8,36 +8,54 @@
   - View もある程度つくる
 * Play わかんない
 
-## model
+## DB Table
 * article
-  - field
-    - id int
-    - title varchar(255)
-    - content_id int
-    - created_at timestamp
-  - method
-    - boolean save()
-    - String getTitle()
-    - int getContentId()
+  - id int
+  - title varchar(255)
+  - content_id int
 * history
-  - field
-    - content_id int
-    - article_id int
-    - content longtext
-    - created_at timestamp
-  - method
-    - int save(int article_id, String content)
-      - return content_id
-    - String getContent(int content_id)
+  - content_id int
+  - article_id int
+  - title varchar(255)
+  - content longtext
+  - created_at timestamp
 * user
   - id varchar(256)
   - password_digest varchar(64) 
     - sha256
-* register
+
+## model
+* Article
+  - field
+    - int id
+    - String title
+    - String content
   - method
-    - boolean createAccount()
-    - boolean deleteAccount()
-    - boolean modifyAccount()
+    - Article(int id)
+    - String getTitle()
+    - String getContent()
+    - int getArticleId()
+* History
+  - field
+    - List<Article> articles
+  - method
+    - History(int articleId)
+    - List<String> getDiff()
+* User
+  - String id
+  - String password_digest
+# Controller
+* RegisterController
+  - method
+    - boolean createAccount(String userId, String password)
+    - boolean deleteAccount(String userId, String password)
+    - boolean modifyAccount(String userId, String oldPassword, String newPassword)
+* WriterController
+  - method
+    - save()
+    - modify()
+    - delete()
+    - getArticle()
 ## これからすること
 * view をなんとかする
 * ページ関係を終わらせる
