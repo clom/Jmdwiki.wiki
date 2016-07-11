@@ -51,11 +51,13 @@
     - boolean deleteAccount(String userId, String password)
     - boolean modifyAccount(String userId, String oldPassword, String newPassword)
 * WriterController
+  - field
+    - History history;
   - method
-    - save()
-    - modify()
-    - delete()
-    - getArticle()
+    - createPage()
+    - modifyPage()
+    - deletePage()
+    - getLatestArticle()
 ## これからすること
 * view をなんとかする
 * ページ関係を終わらせる
