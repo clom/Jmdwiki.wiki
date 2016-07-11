@@ -10,13 +10,17 @@
 
 ## model
 * article
-  - id 
-  - title 
-  - text 
-  - create_at 
+  - id int
+  - title varchar
+  - contents_id int
+  - create_at timestamp
 * history
-  - 
+  - id int
+  - article_id int
+  - contents longtext
+  - create_at timestamp
 * user
-  - 
+  - id varchar
+  - pass varchar sha256
 
 ## これからすること
