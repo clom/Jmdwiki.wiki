@@ -44,11 +44,11 @@
     - int getArticleId()
 * History
   - field
-    - List<Article> articles
+    - List\<Article\> articles
   - method
     - History(int articleId)
       - articleIdより全バージョンのarticleを作成
-    - List<String> getDiff(?)
+    - List\<String\> getDiff(?)
       - 差分表示
 * User
   - field
