@@ -21,7 +21,7 @@
   - create_at timestamp
 * user
   - id varchar
-  - password_digest varchar sha256
+  - password_digest varchar(64) sha256
 
 ## これからすること
 * view をなんとかする
