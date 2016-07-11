@@ -44,11 +44,11 @@
     - int getArticleId()
 * History
   - field
-    - List\<Article\> articles
+    - List\<Article\> articleList
   - method
     - History(int articleId)
       - articleIdより全バージョンのarticleを作成
-    - List\<String\> getDiff(?)
+    - List\<String\> getDiffList(?)
       - 差分表示
 * User
   - field
@@ -82,8 +82,6 @@
     - revertPage()
       - historyとか使って過去ページをば
     - deletePage()
-    - getLatestArticle()
-      - 最新Articleを取得
 
 ## これからすること
 * view をなんとかする
