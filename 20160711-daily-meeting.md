@@ -105,23 +105,22 @@
       - 過去のバージョンへ変更
 
 ## URL
-/user/ POST 新規作成 create
-/user/new/ GET 新規作成画面
-/user/id DELETE 削除 destroy
-/user/id PUT 更新 update
-/user/id/edit GET 編集画面 edit
-/login GET ログイン画面
-/login POST ログイン処理
-/logout POST ログアウト処理
-/article/ GET 一覧 index
-/article/ POST 新規作成 create
-/article/new/ GET 新規作成画面
-/article/id GET 詳細 show
-/article/id DELETE 削除 destroy
-/article/id PUT 更新 update
-/article/id/edit GET 編集画面 edit
+* /user/ POST 新規作成 create
+* /user/new/ GET 新規作成画面
+* /user/id DELETE 削除 destroy
+* /user/id PUT 更新 update
+* /user/id/edit GET 編集画面 edit
+* /login GET ログイン画面
+* /login POST ログイン処理
+* /logout POST ログアウト処理
+* /article/ GET 一覧 index
+* /article/ POST 新規作成 create
+* /article/new/ GET 新規作成画面
+* /article/id GET 詳細 show
+* /article/id DELETE 削除 destroy
+* /article/id PUT 更新 update
+* /article/id/edit GET 編集画面 edit
 
-編集、一覧、新規作成、詳細画面
 ## これからすること
 * view をなんとかする
 * ページ関係を終わらせる
