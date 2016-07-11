@@ -7,6 +7,7 @@
   - Controller の作成
   - View もある程度つくる
 * Play わかんない
+* UIはどうするのか
 
 ## model
 * article
