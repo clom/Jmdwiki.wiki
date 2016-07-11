@@ -18,7 +18,7 @@
   - content_id int
   - article_id int
   - content longtext
-  - create_at timestamp
+  - created_at timestamp
 * user
   - id varchar
   - password_digest varchar(64) 
