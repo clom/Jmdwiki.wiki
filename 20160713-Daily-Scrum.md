@@ -11,5 +11,5 @@
 
 # 問題点
  - merge しないように気をつけること
-
+   - Chrome だったら，PR を merge しない plugin がある
 # やること
