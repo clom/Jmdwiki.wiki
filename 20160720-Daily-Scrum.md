@@ -7,6 +7,6 @@
 * データベース初期化
 
 ##　やること
-view　はよ
-controller つくる
-model はよ
+* view　はよ
+* controller つくる
+* model はよ
