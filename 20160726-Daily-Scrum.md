@@ -13,3 +13,6 @@
    - 簡単化のため， password に変更
 
 # やること
+
+ - Searchbar UI を A
+ - User model の微修正, passwordDigest を password に
