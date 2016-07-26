@@ -4,6 +4,7 @@
  - プロダクション環境の構築
  - 1.sql wo gitignore ni add
  - User.authenticate method
+ - 記事の編集画面を作っている
 
 # 困っていること
 
@@ -11,6 +12,7 @@
    - A案
  - User.authenticate method で passwordDigest を使っているけれど，いいのか
    - 簡単化のため， password に変更
+ - 記事が反映されない
 
 # やること
 
