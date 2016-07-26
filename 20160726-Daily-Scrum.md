@@ -2,7 +2,7 @@
 
  - 検索機能の実装
  - プロダクション環境の構築
- - 1.sql wo gitignore ni add
+ - 1.sql を gitignore に追加
  - User.authenticate method
  - 記事の編集画面を作っている
 
