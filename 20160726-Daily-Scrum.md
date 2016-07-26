@@ -16,3 +16,4 @@
 
  - Searchbar UI を A
  - User model の微修正, passwordDigest を password に
+ - login view を作る
