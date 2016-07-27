@@ -15,7 +15,7 @@
 # やること
 
  - ユーザのログイン・ログアウト
- - Articleのパスワード形式を変更
+ - ユーザのパスワード形式を変更
  - authenticateの実装
  - URLをtitleにして、リンク作成を容易に
  - Article validation
