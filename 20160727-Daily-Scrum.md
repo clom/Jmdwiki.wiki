@@ -18,3 +18,4 @@
  - Articleのパスワード形式を変更
  - authenticateの実装
  - URLをtitleにして、リンク作成を容易に
+ - プレゼン資料の枠組み作り
